@@ -14,4 +14,4 @@ services:
       OPENAI_MODEL: "${OPENAI_MODEL}"
     volumes:
       - ${PROJECT_DIR}:/app:ro
-      - ./workspace:/workspace
+      - ${WORKSPACE_DIR}:/workspace
